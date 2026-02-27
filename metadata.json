@@ -1,0 +1,5 @@
+{
+  "name": "Simple Shades Order Builder",
+  "description": "A simple, blueprint-style tool for clients to measure and order custom Zebra, Roller, and Roman shades.",
+  "requestFramePermissions": []
+}
